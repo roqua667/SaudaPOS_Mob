@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Основа темы: тёмная. -->
+<resources>
+    <style name="Theme.Sauda.Base" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.Sauda.Dialog.Base" parent="android:Theme.Material.Dialog.Alert" />
+</resources>

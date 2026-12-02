@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Поле ввода: при фокусе рамка утолщается и окрашивается в выбранный акцент -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape>
+            <solid android:color="@color/bg" />
+            <stroke android:width="@dimen/stroke_width" android:color="@color/stroke" />
+            <corners android:radius="@dimen/radius_field" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape>
+            <solid android:color="@color/surface" />
+            <stroke android:width="2dp" android:color="?attr/saudaAccent" />
+            <corners android:radius="@dimen/radius_field" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/surface" />
+            <stroke android:width="@dimen/stroke_width" android:color="@color/stroke_strong" />
+            <corners android:radius="@dimen/radius_field" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Тёмная палитра: включается в «Настройки → Тема» или вместе с тёмной темой системы. -->
+<resources>
+    <color name="ink">#F2F2F5</color>
+    <color name="muted">#A3A3B0</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="bg">#111115</color>
+    <color name="surface">#1C1C22</color>
+    <color name="surface_alt">#26262E</color>
+    <color name="stroke">#2C2C35</color>
+    <color name="stroke_strong">#3D3D49</color>
+    <color name="photo_bg">#2A2A32</color>
+
+    <color name="success">#4ADE80</color>
+    <color name="success_tint">#173322</color>
+    <color name="danger">#F87171</color>
+    <color name="danger_tint">#3A1C1C</color>
+
+    <color name="ripple">#26FFFFFF</color>
+    <color name="ripple_on_accent">#33FFFFFF</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Линейная иконка (24dp, обводка 2dp). Цвет задаётся через tint в коде. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M2.05,2.05H4.05L6.71,14.47A2,2 0 0,0 8.71,16.05H18.49A2,2 0 0,0 20.44,14.48L22.09,7.05H5.12" android:fillColor="#00000000" android:strokeColor="@color/ink" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M8,20A1,1 0 1,1 8,22A1,1 0 1,1 8,20Z" android:fillColor="#00000000" android:strokeColor="@color/ink" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M19,20A1,1 0 1,1 19,22A1,1 0 1,1 19,20Z" android:fillColor="#00000000" android:strokeColor="@color/ink" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

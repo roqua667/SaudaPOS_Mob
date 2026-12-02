@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application' version '9.4.0'
+}
+
+android {
+    namespace = 'kz.sauda.pos'
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = 'kz.sauda.pos'
+        minSdk = 28
+        targetSdk = 35
+        versionCode = 1
+        versionName = '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

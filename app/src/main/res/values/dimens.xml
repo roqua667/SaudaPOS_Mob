@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Общие размеры для XML-фонов. Размеры экранов задаются в коде (Ui.java, RegisterScreen.java). -->
+<resources>
+    <dimen name="radius_button">12dp</dimen>
+    <dimen name="radius_field">12dp</dimen>
+    <dimen name="stroke_width">1dp</dimen>
+</resources>

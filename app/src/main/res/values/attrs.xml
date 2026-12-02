@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Цвета акцента, которые меняются в настройках (см. accents.xml). -->
+<resources>
+    <attr name="saudaAccent" format="color" />
+    <attr name="saudaAccentText" format="color" />
+    <attr name="saudaTint" format="color" />
+    <attr name="saudaHighlight" format="color" />
+</resources>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сауда Касса</string>
+
+    <!--
+        Тема приложения. Цвета поверхностей берутся из colors.xml (светлые или тёмные),
+        акцент — из выбранного в настройках стиля Accent.* (accents.xml).
+        Стили полей, списков и радиокнопок применяются и к элементам, созданным в коде.
+    -->
+    <style name="Theme.Sauda" parent="Theme.Sauda.Base">
+        <item name="saudaAccent">#4F2FB3</item>
+        <item name="saudaAccentText">#3D2391</item>
+        <item name="saudaTint">#EFEBFB</item>
+        <item name="saudaHighlight">#334F2FB3</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorPrimary">?attr/saudaAccent</item>
+        <item name="android:colorAccent">?attr/saudaAccent</item>
+        <item name="android:colorControlActivated">?attr/saudaAccent</item>
+        <item name="android:colorControlNormal">@color/muted</item>
+        <item name="android:colorControlHighlight">?attr/saudaHighlight</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:textColorHighlight">?attr/saudaHighlight</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:alertDialogTheme">@style/Theme.Sauda.Dialog</item>
+        <item name="android:editTextStyle">@style/Sauda.Field</item>
+        <item name="android:spinnerStyle">@style/Sauda.Spinner</item>
+        <item name="android:radioButtonStyle">@style/Sauda.Choice</item>
+        <item name="android:dropDownListViewStyle">@style/Sauda.DropDownList</item>
+    </style>
+
+    <!--
+        Диалоги: скруглённая карточка, акцентные кнопки без капслока, крупные зоны нажатия.
+        saudaAccent* здесь не задаются: диалог наследует их из темы окна с выбранным акцентом.
+    -->
+    <style name="Theme.Sauda.Dialog" parent="Theme.Sauda.Dialog.Base">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">?attr/saudaAccent</item>
+        <item name="android:colorControlActivated">?attr/saudaAccent</item>
+        <item name="android:colorControlNormal">@color/muted</item>
+        <item name="android:colorControlHighlight">?attr/saudaHighlight</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/muted</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:buttonBarButtonStyle">@style/Sauda.DialogButton</item>
+        <item name="android:editTextStyle">@style/Sauda.Field</item>
+        <item name="android:spinnerStyle">@style/Sauda.Spinner</item>
+        <item name="android:radioButtonStyle">@style/Sauda.Choice</item>
+        <item name="android:dropDownListViewStyle">@style/Sauda.DropDownList</item>
+    </style>
+
+    <style name="Sauda.DialogButton" parent="android:Widget.Material.Button.Borderless.Colored">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">?attr/saudaAccentText</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">72dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+
+    <!-- Поле ввода в рамке: при фокусе рамка становится акцентной -->
+    <style name="Sauda.Field" parent="android:Widget.Material.Light.EditText">
+        <item name="android:background">@drawable/bg_field</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textColorHint">@color/muted</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <!-- Выпадающий список в той же рамке, со стрелкой справа -->
+    <style name="Sauda.Spinner" parent="android:Widget.Material.Light.Spinner">
+        <item name="android:background">@drawable/bg_spinner</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">40dp</item>
+        <item name="android:popupBackground">@drawable/bg_dialog_popup</item>
+        <item name="android:dropDownVerticalOffset">4dp</item>
+    </style>
+
+    <style name="Sauda.DropDownList" parent="android:Widget.Material.Light.ListView.DropDown">
+        <item name="android:divider">@null</item>
+    </style>
+
+    <!-- Способ оплаты: радиокнопка в виде крупной плитки -->
+    <style name="Sauda.Choice" parent="android:Widget.Material.Light.CompoundButton.RadioButton">
+        <item name="android:button">@null</item>
+        <item name="android:background">@drawable/bg_choice</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/choice_text</item>
+    </style>
+</resources>

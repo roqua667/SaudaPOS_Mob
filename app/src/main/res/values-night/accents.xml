@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Акцентные цвета. Выбирается в «Настройки → Оформление» и накладывается на тему при запуске.
+    saudaAccent — заливки (кнопки, чипы), saudaAccentText — текст и иконки акцентом,
+    saudaTint — мягкий фон выбранного, saudaHighlight — волна нажатия.
+    Тёмная тема: светлее, чтобы читаться на тёмном фоне.
+-->
+<resources>
+    <!-- Фиолетовый -->
+    <style name="Accent.Violet" parent="">
+        <item name="saudaAccent">#6D4AE0</item>
+        <item name="saudaAccentText">#B7A5F7</item>
+        <item name="saudaTint">#2B2346</item>
+        <item name="saudaHighlight">#336D4AE0</item>
+    </style>
+    <!-- Индиго -->
+    <style name="Accent.Indigo" parent="">
+        <item name="saudaAccent">#5B50E0</item>
+        <item name="saudaAccentText">#B4AEF8</item>
+        <item name="saudaTint">#25233F</item>
+        <item name="saudaHighlight">#335B50E0</item>
+    </style>
+    <!-- Синий -->
+    <style name="Accent.Blue" parent="">
+        <item name="saudaAccent">#2F6FE0</item>
+        <item name="saudaAccentText">#9CC0FA</item>
+        <item name="saudaTint">#1D2A44</item>
+        <item name="saudaHighlight">#332F6FE0</item>
+    </style>
+    <!-- Бирюзовый -->
+    <style name="Accent.Teal" parent="">
+        <item name="saudaAccent">#0E8C82</item>
+        <item name="saudaAccentText">#7DDDD2</item>
+        <item name="saudaTint">#15302E</item>
+        <item name="saudaHighlight">#330E8C82</item>
+    </style>
+    <!-- Зелёный -->
+    <style name="Accent.Green" parent="">
+        <item name="saudaAccent">#1A8F45</item>
+        <item name="saudaAccentText">#86E0A6</item>
+        <item name="saudaTint">#18301F</item>
+        <item name="saudaHighlight">#331A8F45</item>
+    </style>
+    <!-- Оранжевый -->
+    <style name="Accent.Orange" parent="">
+        <item name="saudaAccent">#C2410C</item>
+        <item name="saudaAccentText">#FDBA8C</item>
+        <item name="saudaTint">#3A2418</item>
+        <item name="saudaHighlight">#33C2410C</item>
+    </style>
+    <!-- Красный -->
+    <style name="Accent.Red" parent="">
+        <item name="saudaAccent">#D13434</item>
+        <item name="saudaAccentText">#FCA5A5</item>
+        <item name="saudaTint">#3A1E1E</item>
+        <item name="saudaHighlight">#33D13434</item>
+    </style>
+    <!-- Розовый -->
+    <style name="Accent.Pink" parent="">
+        <item name="saudaAccent">#C81E66</item>
+        <item name="saudaAccentText">#F9A8D4</item>
+        <item name="saudaTint">#3A1C2B</item>
+        <item name="saudaHighlight">#33C81E66</item>
+    </style>
+    <!-- Кофейный -->
+    <style name="Accent.Coffee" parent="">
+        <item name="saudaAccent">#A0521A</item>
+        <item name="saudaAccentText">#F0B98A</item>
+        <item name="saudaTint">#352616</item>
+        <item name="saudaHighlight">#33A0521A</item>
+    </style>
+    <!-- Графит -->
+    <style name="Accent.Graphite" parent="">
+        <item name="saudaAccent">#52627A</item>
+        <item name="saudaAccentText">#CBD5E1</item>
+        <item name="saudaTint">#262B33</item>
+        <item name="saudaHighlight">#3352627A</item>
+    </style>
+</resources>

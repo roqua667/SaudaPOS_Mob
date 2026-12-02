@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Светлая палитра. Тёмная — в values-night/colors.xml.
+    Акцентный цвет выбирается в настройках (values/accents.xml).
+-->
+<resources>
+    <!-- Текст -->
+    <color name="ink">#16161D</color>
+    <color name="muted">#6B6B78</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Поверхности -->
+    <color name="bg">#F5F5F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#F0F0F4</color>
+    <color name="stroke">#EBEBF0</color>
+    <color name="stroke_strong">#DCDCE3</color>
+    <color name="photo_bg">#F1F1F5</color>
+
+    <!-- Состояния -->
+    <color name="success">#15803D</color>
+    <color name="success_tint">#E7F5EC</color>
+    <color name="danger">#C62828</color>
+    <color name="danger_tint">#FDECEC</color>
+
+    <color name="ripple">#1A16161D</color>
+    <color name="ripple_on_accent">#33FFFFFF</color>
+
+    <!-- Акцент по умолчанию: только для значка приложения в лаунчере -->
+    <color name="accent">#4F2FB3</color>
+</resources>

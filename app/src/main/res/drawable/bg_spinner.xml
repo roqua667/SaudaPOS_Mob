@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Выпадающий список: та же рамка, что у поля ввода, и стрелка справа -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ripple">
+    <item>
+        <layer-list>
+            <item android:drawable="@drawable/bg_field" />
+            <item
+                android:width="20dp"
+                android:height="20dp"
+                android:end="14dp"
+                android:gravity="end|center_vertical"
+                android:drawable="@drawable/ic_chevron_down" />
+        </layer-list>
+    </item>
+</ripple>
